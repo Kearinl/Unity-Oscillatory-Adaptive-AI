@@ -1,0 +1,26 @@
+name: Verify Benchmarks & Interpretability
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: Install dependencies
+        run: |
+          pip install pandas torch
+      - name: Verify Benchmark CSV Ledger & Artifacts
+        run: |
+          python verify_benchmarks.py
+      - name: Run Sparse Autoencoder Interpretability Test
+        run: |
+          python engines/reasoning/sae_interpretability.py
