@@ -1,5 +1,4 @@
 # QCST - Universal Cognitive Architecture
-[![Verify Benchmarks & Interpretability](https://github.com)](https://github.com)
 An experimental, modular cognitive framework designed to model **perception, memory, reasoning, learning, and adaptive behavior** across artificial environments—strictly separating conventional machine learning from experimental quantum-inspired control mechanics.
 
 ---
