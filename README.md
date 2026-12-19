@@ -58,5 +58,8 @@ Pre-trained PyTorch policy weights (`448 KB – 667 KB` each) from our top bench
 - `models/bench2_raycast_qcst.pt` — Trained 15-ray 3D Raycast + moving obstacle QCST policy (`90%` peak rolling mastery).
 - `models/bench3_ablation_dummyclock.pt` — Trained 10Hz Dummy Clock ablation policy (`2,119` total wins).
 
+## Conceptual Origins
+This empirical benchmark suite and `QCSTModule.cs` component originated from the broader theoretical cognitive framework explored in **[QCST (Quantum Cognitive Synthesis Theory)](https://github.com)**, isolated here into a testable, classical reinforcement learning control architecture.
+
 ## License
 MIT License
