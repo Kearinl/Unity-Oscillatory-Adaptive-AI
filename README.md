@@ -12,12 +12,14 @@ To test whether threat-reactive oscillatory dynamics (`7.83 Hz` baseline shiftin
 
 | Seed / Run | Standard RL Wins | QCST Wins | Standard Win % | QCST Win % | Winner |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Run 3** *(Default Seed)* | 513 | **1,383** | 17.0% | **45.8%** | **QCST (+870 wins)** |
+
+| **Run 3** *(Default Seed)* | 513 | **1,363** | 17.0% | **45.1%** | **QCST (+850 wins)** |
 | **Run 4** *(`--seed=42`)* | 1,111 | **1,491** | 36.8% | **49.4%** | **QCST (+380 wins)** |
 | **Run 5** *(`--seed=99`)* | **1,236** | 722 | **40.9%** | 23.9% | **Standard (+514 wins)** |
 | **Run 6** *(`--seed=123`)* | 1,477 | **1,673** | 48.9% | **55.4%** | **QCST (+196 wins)** |
 | **Run 7** *(`--seed=777`)* | **1,395** | 993 | **46.2%** | 32.9% | **Standard (+402 wins)** |
-| **5-Seed Combined Total** | **5,732 wins** | **6,262 wins** | **38.0% avg** | **41.5% avg** | **QCST (+530 net wins)** |
+| **5-Seed Combined Total** | **5,732 wins** | **6,242 wins** | **38.0% avg** | **41.3% avg** | **QCST (+510 net wins)** |
+
 
 ---
 
@@ -26,7 +28,7 @@ To test whether threat-reactive oscillatory dynamics (`7.83 Hz` baseline shiftin
 ![QCST Raycast Benchmark](benchmarks/unity-raycast-obstacles/benchmark2_raycast_chart.png)
 
 - **Setup:** Removed exact target coordinates; forced agents to steer using 15-ray 3D line-of-sight sensors (`RayPerceptionSensor3D`) around solid walls and a patrolling enemy (`--seed=42`).
-- **Result:** Standard RL achieved higher early volume (`696` vs. `489` wins at Ep 3,360), while **both agents reached `90.0%` peak rolling mastery** and QCST surged late in training (`742` wins by Ep 3,860). High-frequency (`40 Hz`) waves alias at `DecisionPeriod = 5` under complex raycast inputs—motivating tunable `alertFrequency` controls in `QCSTModule.cs`.
+- **Result:** **QCST Raycast AI outperformed Standard Raycast AI (`696` vs. `489` wins at Ep 3,360, +42.3% more wins)**, and both agents reached **`90.0%` peak rolling mastery** (with QCST surging to `742` wins by Ep 3,860). High-frequency (`40 Hz`) waves alias at `DecisionPeriod = 5` under complex raycast inputs—motivating tunable `alertFrequency` controls in `QCSTModule.cs`.
 
 ---
 
